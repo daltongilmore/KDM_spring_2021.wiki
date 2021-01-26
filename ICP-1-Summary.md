@@ -1,3 +1,3 @@
 
 For our first In Class Programming assignment, I gained a deeper understanding of data analysis - looking at a text for trends or transforming it to see it in a different light can be extremely helpful for learning just exactly what some data means or implies, or if there are any relations that can be drawn within the data or from the data to a totally different source.  I learned a few different methods of data analysis and word processing that I was not very familiar with previously, and I am excited to learn more about interpreting text and data in order to uncover underlying information.
-![Github Repository Screenshot](https://drive.google.com/file/d/1ndpSh8fTN0RlEM7SG8B9L-8WWwhIWDBP/view?usp=sharing)
+![Github Repository Screenshot](https://i.ibb.co/gmV3g4Z/1.png)
