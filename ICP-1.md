@@ -33,19 +33,19 @@ The first challenge that I faced was being reintroduced to Python, which I have 
 
 ## Screenshots
 ### GitHub Repository:
-![GitHub Repository Screenshot](https://i.ibb.co/2jjzZyj/1.png)
+![GitHub Repository Screenshot](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%201/Screenshots/github.png)
 
 ### Initial code:
-![Initial Code](https://i.ibb.co/bKbt9nZ/2.png)
+![Initial Code](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%201/Screenshots/icp1%20setup.png)
 
 ### Task 1 code + execution:
-![Task 1](https://i.ibb.co/n8DC2BT/task1.png)
+![Task 1](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%201/Screenshots/icp1%20task1.png)
 
 ### Task 2 code + execution:
-![Task 2](https://i.ibb.co/kKFzJjx/task2.png)
+![Task 2](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%201/Screenshots/icp1%20task2.png)
 
 ### Task 3 code + execution:
-![Task 3](https://i.ibb.co/FYCVRFL/task3.png)
+![Task 3](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%201/Screenshots/icp1%20task3.png)
 
 ***
 
