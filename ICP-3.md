@@ -1,5 +1,5 @@
 ## ICP Description
-The purpose of ICP 3 is to develop our knowledge and understanding of information extraction. We became familiar with triplet extraction as well as 5 different semantic relationships achieved through WordNet. The purpose of this assignment was to use python libraries to achieve information extraction without utilizing coreNLP.
+The purpose of ICP 3 is to develop our knowledge and understanding of information extraction. We became familiar with triplet extraction as well as 5 different lexical relationships achieved through WordNet. The purpose of this assignment was to use python libraries to achieve information extraction without utilizing coreNLP.
 
 ## Learning Achievements
 For the third ICP, I gained a better understanding of information extraction and how to achieve it through multiple examples in python. For one, I learned how complicated triplet extraction can be without an API to retrieve information from. Without multiple functions, rulesets, and definitions, triplet extraction usually only provides a very basic 3-word output that will not always successfully analyze the data. Also, lexical relations such as hyponyms and hypernyms can give further insight as to what a word relates to, belongs to, or gives birth to. These relations are an essential basis for data analysis, especially in the area of information extraction.
