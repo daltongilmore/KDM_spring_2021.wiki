@@ -81,10 +81,10 @@ We then used WebVOWL to visualize our ontology. <br><br>
 ***
 
 # Challenges
-
+This ICP was not particularly challenging. It was enjoyable to learn about Protégé and the semantic web through the tutorial.
 ***
 
 
 # Links
-[ICP 7 - YouTube]()
+[ICP 7 - YouTube](https://youtu.be/xAv-nwV9NJM)
 
