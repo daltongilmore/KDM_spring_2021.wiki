@@ -1,12 +1,31 @@
 # ICP Description
-
+For ICP 7, we utilized Protégé to create an OWL ontology. Through the tutorial in the slides given to us, we made this ontology to create a family with classes such as Gender, Ethnicity, and Person as well as further subclasses. We represented relationships and family dynamics through Protégé's functions and then reported the entities, predicates, and triplets that are present in the ontology. Finally, we represented our ontology visually by uploading it to WebVOWL.<br>
+Protégé is a free, open-source  platform to construct domain models and knowledge-based  applications  with  ontologies. Ontologies  range from taxonomies, classifications,  database schemas to fully axiomatized theories. Ontologies  are now central  to many applications  such  as scientific knowledge  portals, information management  and integration systems,  electronic  commerce and web services.
 # Learning Achievements
-
+I developed a decent understanding of Protégé's IDE and functions, WebVOWL's utility when it comes to ontologies, and the semantic web. I was able to see how these three things can come together when building an ontology and how to create an efficient way of connecting entities and concepts and showing their relationships and properties. An ontology is a fantastic way of creating this, and the family ontology was a good example to show how these dynamics can be made and represented through this technology. Overall, I learned that Protégé and WebVOWL are excellent for organizing certain information about entities and their relations and properties, as well as how the semantic web can interpret data from the internet.
 # Task 1: Create Ontology Using Protégé
-For this task we used protégé to build a local OWL Ontology representing a family while following a tutorial. 
+For this task we used protégé to build a local OWL ontology representing a family while following a tutorial. 
 ## Report the Entities
+- Ethnicity
+- Gender
+- Person
+- Daughter
+- Father
+- Mother
+- Offspring
+- Parent
+- Son
 ## Report the Predicates
+- hasChild
+- hasGender
+- hasParent
+- hasSibling
+- fullName
 ## Report the Triplets
+- (Mary, hasGender, Female)
+- (Mary, fullName, "Mary Jost")
+- (Dalton, hasGender, Male)
+- (Dalton, fullName, "Dalton Gilmore")
 ## Steps
 ### 1. Build new OWL ontology project
 ![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%207/Screenshots/1setup.PNG) <br>
