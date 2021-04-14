@@ -56,7 +56,7 @@ For a batch size of half the original, 128, the model took around 20 less second
 ![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%2010/Screenshots/e_2.PNG)<br>
 ### Part F
 **Report all the changes into a tabular form for easy comparison.**<br>
-
+![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%2010/Screenshots/table.PNG)
 ***
 
 ## Challenges
