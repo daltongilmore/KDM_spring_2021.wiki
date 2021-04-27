@@ -14,7 +14,7 @@ I then used the necessary code to transform and shape the data accordingly. <br>
 LSTM was then used to model the training data. The batch size was set to 16 with 25 Epochs. <br>
 ![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%2012/Screenshots/4.PNG)<br>
 ![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%2012/Screenshots/5.PNG)<br>
-The resulting loss was .044% for the training.<br><br>
+The resulting loss was .44% for the training.<br><br>
 ***
 The next step was to use this data to predict data. I attempted to use the 2010-2015 data that has now been used for training to try and predict the WMT stock prices for the year of 2016. I used the same methods employed in the previous code to bring in the dataset for 2016 and shape/process the data into a pandas data frame.<br>
 ![](https://github.com/daltongilmore/KDM_spring_2021/blob/master/ICP%2012/Screenshots/6.PNG)<br>
