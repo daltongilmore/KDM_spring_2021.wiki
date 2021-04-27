@@ -30,5 +30,5 @@ This ICP was easy and straightforward. Shaping and preprocessing the data took s
 
 
 ## Links
-[ICP 12 - YouTube]()
+[ICP 12 - YouTube](https://youtu.be/gdz0joh7yXo)
 
